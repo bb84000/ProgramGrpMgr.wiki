@@ -1,4 +1,4 @@
-[Vers page d'accueil en Français](https://github.com/bb84000/Progman/wiki/Accueil)
+[Vers page d'accueil en Français](https://github.com/bb84000/ProgramGrpMgr/wiki/Accueil)
 
 Welcome !
 
