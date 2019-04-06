@@ -9,7 +9,7 @@ Program Group Manager (Progman), is a miniature "sub-desktop" which groups sever
 The shortcut of the "sub-desktop" on the desktop can replace those of the applications its contain, saving space
 on the desktop and making easier launching of applications.
 
-![Program Group Manager](https://github.com/bb84000/Progman/blob/master/Images/progman_fr.jpg?raw=true)
+![Program Group Manager](https://raw.githubusercontent.com/bb84000/ProgramGrpMgr/master/Images/progman_fr.jpg)
 
 You can create how many "sub-desktops" you need, each one grouping  applications by classes, for instance "Games", "Communicationss", "Video", etc. each "sub-desktop" having its own shortcut and specific settings. 
 
