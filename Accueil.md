@@ -8,7 +8,7 @@ le raccourci de l'application que vous voulez lancer, parce qu'il y a trop d’i
 Le Gestionnaire de Groupe de programmes (Progman), est un "sous-bureau" qui regroupe plusieurs raccourcis d'applications. le raccourci de  ce "sous-bureau" sur le bureau peut remplacer tous ceux des applications qu'il
 contient, réduisant l'encombrement sur le bureau et facilitant le lancement des applications.
 
-![Program Group Manager](https://github.com/bb84000/Progman/blob/master/Images/progman_fr.jpg?raw=true)_
+![Program Group Manager](https://github.com/bb84000/ProgramGrpMgr/blob/master/Images/progman_fr.jpg?raw=true)_
  
 Vous pouvez créer autant de "sous-bureaux" que vous le souhaitez, chacune regroupant des applications par catégories, par exemple, "Jeux", "Communications", "Vidéo", etc. chaque "sous-bureau" ayant son propre raccourci et sa configuration spécifique.
 
