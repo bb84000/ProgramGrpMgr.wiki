@@ -12,7 +12,7 @@ on the desktop and making easier launching of applications.
 ![Program Group Manager](https://raw.githubusercontent.com/bb84000/ProgramGrpMgr/master/Images/progman_fr.jpg)
 
 ### INSTALLATION
-[Download archive](https://github.com/bb84000/ProgramGrpMgr/raw/master/ProgramGrpMgr.zip), extract and run InstallMailInBox.exe, then follow instructions of the setup program.
+[Download archive](https://github.com/bb84000/ProgramGrpMgr/raw/master/ProgramGrpMgr.zip), extract and run InstallPrgGrpMgr.exe, then follow instructions of the setup program.
 
 
 You can create how many "sub-desktops" you need, each one grouping  applications by classes, for instance "Games", "Communicationss", "Video", etc. each "sub-desktop" having its own shortcut and specific settings. 
