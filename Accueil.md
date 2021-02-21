@@ -11,7 +11,7 @@ contient, réduisant l'encombrement sur le bureau et facilitant le lancement des
 ![Program Group Manager](https://raw.githubusercontent.com/bb84000/ProgramGrpMgr/master/Images/progman_fr.jpg)_
  
 ### INSTALLATION
-[Télécharger l'archive](https://github.com/bb84000/ProgramGrpMgr/raw/master/ProgramGrpMgr.zip), puis extraire et exécuter InstallMailsInBox.exe, et suivre les instructions du programme d'installation.
+[Télécharger l'archive](https://github.com/bb84000/ProgramGrpMgr/raw/master/ProgramGrpMgr.zip), puis extraire et exécuter InstallPrgGrpMgr.exe, et suivre les instructions du programme d'installation.
 
 Vous pouvez créer autant de "sous-bureaux" que vous le souhaitez, chacune regroupant des applications par catégories, par exemple, "Jeux", "Communications", "Vidéo", etc. chaque "sous-bureau" ayant son propre raccourci et sa configuration spécifique.
 
