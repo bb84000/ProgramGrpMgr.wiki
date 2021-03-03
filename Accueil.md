@@ -19,4 +19,4 @@ Le Gestionnaire de Groupe de Programmes s'est inspiré du Gestionnaire de Progra
 
 Plateforme : Windows XP, 7, 8, 8.1, 10
 Langue: Anglais, Français
-Développement : Delphi 7
+Développement : Lazarus - FPC
